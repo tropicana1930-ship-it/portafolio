@@ -125,7 +125,7 @@ values
 ('calidad-berries-pro','Calidad Berries Pro','App móvil · Operación','Aplicación para muestreos, defectos y evaluación de calidad en campo, con captura offline y sincronización controlada.','https://github.com/fernandacherry60-creator/Calidad-berries',2),
 ('nieto-green-care','Nieto Green Care','App · Panel administrativo','Ecosistema de operaciones de jardinería: clientes, cotizaciones, agenda, trabajos, trabajadores, facturación, rutas y seguimiento.','https://github.com/Yamilethklu/NietoGreenCareApp',3),
 ('klunder-ai-business','Klunder AI Business','SaaS · Inteligencia artificial','Plataforma multiempresa en desarrollo para centralizar agentes de IA, automatizaciones y paneles por organización.','https://github.com/klunderyami/agentes_tropi_saas',4),
-('tropimahuix-tropicana','Tropimahuix / Tropicaña','Ecommerce · Marca','Ecommerce para marca veracruzana de bebidas: catálogo, carrito, órdenes y administración.','https://tropimahuix.vercel.app',5),
+('tropimahuix-tropicana','Tropimahuix / Tropicaña','Ecommerce · Marca','Ecommerce para marca veracruzana de bebidas: catálogo, carrito, órdenes y administración.','https://xn--tropicaamahuix-wnb.net',5),
 ('comicklu','ComicKlu','Software creativo · IA','Estudio web para crear cómics y contenido multimedia con IA, biblioteca y exportación.','https://github.com/Yamilethklu/comicklu',6),
 ('pdf-express','PDF Express','Micro-SaaS · PDF','Herramientas para unir, comprimir y extraer páginas PDF con modelo freemium.','https://github.com/klunderyami/pdf-express-app',7),
 ('andromeda','Andromeda','Aplicación · Proyecto independiente','Proyecto móvil independiente. Ficha preparada para completar con capturas y demo autorizadas.','',8),
@@ -134,10 +134,12 @@ values
 ('mooni','MOONI','Backend · Movilidad','Backend y conectores para plataforma de transporte bajo demanda, con rutas e integración de mensajería.','https://github.com/Yamilethklu/mooni',11),
 ('sistema-alertas','Sistema de Alertas','Automatización · Alertas','Monitor de fuentes públicas que detecta señales y envía alertas privadas.','https://github.com/Yamilethklu/sistema_alertas',12),
 ('orbit-fleet','Orbit Fleet','SaaS · Arquitectura GPS','Base SaaS para gestión de flotas con API, mapas y datos geoespaciales.','https://github.com/Yamilethklu/gps-saas-boilerplate',13),
-('utilidades-mx','Utilidades MX','Web · Herramientas','Calculadora de IVA, contador de palabras, generador de contraseñas y división de propinas.','https://github.com/tropicana1930-ship-it/utilidades',14),
+('utilidades-mx','Utilidades MX','Web · Herramientas','Calculadora de IVA, contador de palabras, generador de contraseñas y división de propinas.','https://utilidades-mx.vercel.app',14),
 ('tienda-hub','TiendaHub','Ecommerce · Prototipo','Prototipo de marketplace multivendedor con escaparate, carrito y paneles.','https://github.com/tropicana1930-ship-it/tienda-_hub',15),
 ('klunder-digital-studio','Klunder Digital Studio','Sitio · Cotización · Panel','Sitio profesional con catálogo de proyectos, formulario de cotización y panel privado.','https://klunder-digital-studio-zrfd.vercel.app',16),
-('android-security-analyzer','Android Security Analyzer','Android · Ciberseguridad','Aplicación y backend para análisis de configuraciones de seguridad y reportes.','https://github.com/tropicana1930-ship-it/AndroidSecurityAnalyzer1',17)
+('android-security-analyzer','Android Security Analyzer','Android · Ciberseguridad','Aplicación y backend para análisis de configuraciones de seguridad y reportes.','https://github.com/tropicana1930-ship-it/AndroidSecurityAnalyzer1',17),
+('cvrapido-mx','CVRápido MX','Web app · Herramienta gratuita','Aplicación web para crear currículums profesionales con editor, vista previa en vivo y descarga en PDF, sin registro.','https://cvrapido-mx.vercel.app',18),
+('racha-app','Racha','PWA · App de hábitos · Preview privado','Aplicación de retos diarios de 60 segundos con seguimiento de rachas, niveles y calendario de actividad. La versión desplegada está en preview privado.','',19)
 on conflict (slug) do update set
   title = excluded.title,
   category = excluded.category,
