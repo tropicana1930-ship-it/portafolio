@@ -1,6 +1,6 @@
 # Biblioteca multimedia del portafolio
 
-Sube los recursos dentro de la carpeta de cada proyecto. **No necesitas editar el HTML para que aparezcan** si respetas estos nombres:
+Ahora puedes cargar los medios desde el panel privado `/admin.html`; ya no necesitas editar el HTML ni subir archivos al repositorio. La estructura anterior se conserva como referencia para archivos estáticos.
 
 - Imagen de portada: `images/cover.webp`
 - Video demostrativo: `videos/demo.mp4`
