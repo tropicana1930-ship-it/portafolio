@@ -126,3 +126,7 @@ footer{background:#fffaff;color:#85809a;border-top:1px solid #eee8f7}
 .project-card{display:flex;flex-direction:column}
 .project-info{flex:1}
 @media(max-width:800px){.project-info p{-webkit-line-clamp:3;min-height:0}.project-card{padding:9px}}
+
+/* Capturas automáticas de sitios públicos: conservan los controles de enlace */
+.project-visual.has-site-shot .portfolio-art{opacity:1;object-fit:cover;background:#fff}
+.project-visual.has-site-shot>*:not(.portfolio-art):not(.visual-no):not(.visual-link){display:none}
