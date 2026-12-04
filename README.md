@@ -24,7 +24,7 @@ CinedigPlay / TelePlay (integraciones Drive → Telegram → TelePlay → Cinedi
 La galería distingue productos desplegados, prototipos y proyectos en desarrollo; no presenta como producción las demostraciones que aún no tienen backend, persistencia o integraciones activas.
 
 ## Despliegue
-Es un sitio estático: directorio raíz con `index.html`, sin comando de build ni variables de entorno. Cloudflare Pages es una opción gratuita para un portafolio profesional estático. Vercel Hobby tiene capacidad de proyectos, pero sus términos limitan ese plan a uso personal/no comercial; para un portafolio que promociona servicios profesionales, utiliza Vercel Pro.
+Es un sitio estático: directorio raíz con `index.html`, sin comando de build ni variables de entorno. Vercel Hobby permite hasta 200 proyectos por equipo, pero sus términos restringen ese plan al uso personal/no comercial; para un portafolio que promociona servicios profesionales, corresponde Vercel Pro. Cloudflare Pages también puede alojar el sitio estático (Free: 100 proyectos por cuenta, 500 builds/mes y archivos de hasta 25 MiB); no uses su CDN gratuito para servir videos grandes: aloja demos en un servicio de video o usa el producto de video correspondiente.
 
 ## Repositorio
 https://github.com/tropicana1930-ship-it/portafolio
