@@ -23,8 +23,8 @@
   video.muted=true;
   video.loop=true;
   video.playsInline=true;
-  video.preload='metadata';
-  video.src=`media/projects/${folder}/videos/demo.mp4`;
+  video.preload='none';
+  video.dataset.src=`media/projects/${folder}/videos/demo.mp4`;
   video.addEventListener('loadeddata',()=>{
    video.classList.add('loaded');
    const playback=video.play();
@@ -32,6 +32,19 @@
   });
   video.addEventListener('error',()=>video.remove());
   visual.prepend(video);
+  if('IntersectionObserver' in window){
+   const videoObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+    if(entry.isIntersecting){
+     const target=entry.target;
+     target.src=target.dataset.src;
+     target.load();
+     videoObserver.unobserve(target);
+    }
+   }),{rootMargin:'180px'});
+   videoObserver.observe(video);
+  }else{
+   video.src=video.dataset.src;
+  }
  });
  document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{
   document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
