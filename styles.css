@@ -62,3 +62,60 @@
 .visual-racha{background:radial-gradient(circle at 50% 35%,#f9731640,transparent 42%),linear-gradient(135deg,#17143d,#312e81)}
 .racha-mini{width:48%;min-height:190px;margin:28px auto 0;border:1px solid #ffffff30;border-radius:24px;background:linear-gradient(160deg,#29245e,#11102e);box-shadow:0 20px 50px #0006;color:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}
 .racha-mini .flame{font-size:20px}.racha-mini b{font-size:24px;letter-spacing:-.06em}.racha-mini b span{color:#fb923c}.racha-mini strong{font-size:54px;line-height:1;color:#fdba74}.racha-mini small{font-size:8px;letter-spacing:.18em}.racha-mini i{font-style:normal;font-size:8px;color:#c4b5fd;margin-top:8px}
+
+
+/* Rediseño claro, colorido y organizado */
+:root{--bg:#fffaff;--panel:#fff;--text:#202445;--muted:#667085;--line:#e8e5f2;--lime:#7c3aed;--violet:#a78bfa}
+body{background:#fffaff;color:#202445}.grain{display:none}
+.intro{background:linear-gradient(135deg,#fffaff,#f3e8ff 55%,#fff1f2);color:#25234b}
+.intro-mark{border-color:#c4b5fd;color:#6d28d9}.intro-mark:before{border-color:#c4b5fd}.intro-mark:after{border-color:#f9a8d4}.intro-mark i{background:#f59e0b}
+.intro p{color:#26234a}.intro small{color:#7c7894}
+.topbar{position:absolute;background:#ffffffdf;backdrop-filter:blur(16px);border-bottom:1px solid #eee8f7;color:#25234b}
+.brand{color:#26234b}.brand-mark{border:0;border-radius:12px;background:linear-gradient(135deg,#7c3aed,#ec4899,#fb923c);color:#fff}
+.brand small{color:#77738d}.topbar nav{color:#56536d}.topbar nav a:hover,.text-link:hover{color:#7c3aed}
+.nav-cta{background:#f5f0ff;border:1px solid #ddd0ff;color:#6d28d9}.menu-toggle{color:#25234b}
+.wrap{width:min(1180px,88%)}
+.hero{min-height:650px;padding-top:140px;padding-bottom:55px;grid-template-columns:1fr 1fr}
+.eyebrow{color:#7c3aed}.pulse{background:#f59e0b;box-shadow:0 0 15px #f59e0b}
+h1{font-size:clamp(48px,5.3vw,72px);letter-spacing:-4px;color:#25234b;line-height:1.05}
+h1 em,h2 em{color:#9333ea;letter-spacing:-3px}.hero-lead{color:#62617b;font-size:15px}
+.btn.primary{background:linear-gradient(100deg,#7c3aed,#d946ef,#fb923c);color:#fff;border-radius:999px;box-shadow:0 10px 24px #a78bfa33}
+.text-link{color:#6d28d9}.hero-meta{color:#89859e}
+.hero-art{height:430px;border-radius:32px;overflow:visible}.hero-generated{width:100%;height:100%;object-fit:contain;filter:drop-shadow(0 22px 36px #7c3aed20)}
+.ticker{height:54px;border-block:1px solid #eee8f7;background:linear-gradient(90deg,#faf5ff,#fff1f2,#fffbeb);color:#615d79}.ticker i{color:#d946ef}
+.section{padding-top:92px;padding-bottom:100px}.section-head{margin-bottom:36px}
+.section-head h2,.about h2,.contact h2{font-size:clamp(36px,4vw,52px);letter-spacing:-2.8px;color:#25234b}
+.section-head p{color:#73718b}.filters{gap:8px;margin-bottom:22px}
+.filter{border:1px solid #e7def7;background:#fff;color:#625c7b;border-radius:999px;padding:10px 15px;box-shadow:0 3px 12px #7c3aed0b}
+.filter.active,.filter:hover{background:#7c3aed;border-color:#7c3aed;color:#fff}
+.project-grid{gap:30px 22px}
+.project-card{background:#fff;border:1px solid #eee9f7;border-radius:20px;padding:10px;box-shadow:0 8px 28px #473b7110;overflow:hidden}
+.project-card:hover{transform:translateY(-5px);box-shadow:0 16px 34px #473b7118}
+.project-visual{height:230px;border:0;border-radius:14px;overflow:hidden;background:#f5f0ff}
+.portfolio-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;opacity:.98}
+.project-visual>*:not(.portfolio-art){position:relative;z-index:2}
+.project-visual .visual-no{top:14px;left:15px;padding:7px 10px;border-radius:999px;background:#ffffffdf;color:#5b5278;font-size:8px}
+.project-visual .visual-link{right:12px;top:12px;background:#ffffffdd;color:#6d28d9;border:0}
+.project-info{padding:5px 8px 0;margin-top:10px}.project-type{color:#8b5cf6;font-size:8px}
+.project-info h3{font-size:18px;color:#26234b;margin:6px 0}.project-info p{color:#74718a;font-size:11px;line-height:1.7}
+.project-year{color:#a5a0b8}.chips{padding:0 8px 8px;margin-top:12px}
+.chips span{border:1px solid #eee7f8;background:#faf8ff;color:#77718f;border-radius:999px;font-size:7px}
+.more-note{color:#7b7890}.more-note a{color:#7c3aed}
+.services{background:linear-gradient(135deg,#f6f0ff,#fff4f7 55%,#fff9e9);padding:92px 0}
+.services .section-head h2{color:#25234b}.services .section-head p{color:#74718a}
+.service-list{border-color:#e6def3}.service-list article{border-color:#e6def3;padding:22px 12px}
+.service-list>article>span{color:#9333ea}.service-list h3{color:#28264a;font-size:19px}
+.service-list p{color:#74718a}.service-list article>b{color:#9333ea}
+.about{padding:100px 0}.about-stamp{border-color:#c4b5fd;color:#7c3aed;background:linear-gradient(145deg,#faf5ff,#fff)}
+.about-stamp:before{border-color:#d8b4fe}.about-stamp small{color:#8b83a4}
+.about-copy{color:#68657f;font-size:13px}.skills span{border:1px solid #e8e0f5;background:#fff;color:#6b6683;border-radius:999px}
+.contact{background:linear-gradient(120deg,#7c3aed,#c026d3 52%,#f97316);color:#fff;padding:88px 0 28px}
+.contact .eyebrow{color:#fff3c4}.contact h2{color:#fff}.contact h2 em{color:#ffdf83}
+.contact-copy>p{color:#f4eaff}.contact-link{color:#fff;border-color:#ffffff77}
+.contact-bottom{border-color:#ffffff66;color:#fff0f8}
+.quote-form{background:#fff;border:1px solid #ffffffaa;box-shadow:0 18px 55px #34135c35;border-radius:22px}
+.quote-form label{color:#514b68}.quote-form input,.quote-form select,.quote-form textarea{background:#fffaff;border:1px solid #e7def4;color:#292545}
+.quote-form input:focus,.quote-form select:focus,.quote-form textarea:focus{border-color:#9333ea}
+.quote-feedback{color:#7c3aed}.quote-privacy{color:#8a849f}
+footer{background:#fffaff;color:#85809a;border-top:1px solid #eee8f7}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:120px;gap:10px}.hero-art{height:280px;grid-row:1}.hero-copy{grid-row:2}h1{font-size:clamp(43px,11vw,62px);letter-spacing:-3px}.section{padding:70px 0}.project-grid{grid-template-columns:1fr}.project-visual{height:220px}.topbar nav{background:#fffaff;color:#4f4968;border-bottom:1px solid #eee8f7}.topbar nav a{color:#4f4968}}
