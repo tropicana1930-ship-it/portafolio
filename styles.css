@@ -36,3 +36,20 @@
 .project-video.loaded{opacity:1;z-index:2}
 .project-visual .visual-no{z-index:4}
 .project-visual .visual-link{z-index:5}
+
+/* Formulario de cotización y acceso al panel privado */
+.topbar nav .nav-cta{border:1px solid #a8e86b66;padding:10px 14px;border-radius:999px;color:var(--lime)}
+.contact-layout{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,7vw,100px);align-items:start;margin-top:32px}
+.contact-copy>p{max-width:480px;color:var(--muted);line-height:1.8;margin:24px 0 36px}
+.quote-form{display:grid;gap:17px;padding:clamp(22px,4vw,38px);border:1px solid var(--line);background:#10141d;border-radius:18px}
+.quote-form label{display:grid;gap:8px;color:#c7ccd5;font-size:12px;letter-spacing:.02em}
+.quote-form input,.quote-form select,.quote-form textarea{width:100%;background:#090d14;border:1px solid #303847;color:#f5f6f8;border-radius:9px;padding:13px 14px;font:inherit;font-size:14px;outline:none}
+.quote-form input:focus,.quote-form select:focus,.quote-form textarea:focus{border-color:var(--lime)}
+.quote-form textarea{resize:vertical;min-height:130px}
+.quote-form select:invalid{color:#7e8794}
+.quote-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.quote-form .btn{justify-self:start;border:0;cursor:pointer}
+.quote-form .btn:disabled{opacity:.55;cursor:wait}
+.quote-feedback{min-height:20px;color:var(--lime);font-size:13px;margin:0}
+.quote-privacy{font-size:10px;color:var(--muted)}
+@media(max-width:800px){.contact-layout{grid-template-columns:1fr}.quote-two{grid-template-columns:1fr}.topbar nav .nav-cta{padding:8px 11px}}
