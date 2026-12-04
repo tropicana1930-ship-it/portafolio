@@ -13,6 +13,6 @@ El sitio detecta los archivos disponibles automáticamente. Si no subes una port
 
 ## Recomendaciones
 - Portadas: WebP, 1600 × 1000 px, horizontal.
-- Videos: MP4 H.264, 1080p, 10–30 segundos, sin audio o con audio controlado.
+- Videos: MP4 H.264, 1080p, 10–30 segundos. Si se publica en Vercel Pro, el archivo puede ir en el repositorio si respeta los límites de GitHub; si se usa Cloudflare Free, inserta un video externo o usa el servicio de video de Cloudflare en vez de servir MP4 grandes desde Pages.
 - No subas credenciales, datos personales, información de usuarios ni material de clientes sin autorización.
 - Para videos pesados, usa un enlace externo/streaming en vez de guardarlos en el repositorio.
