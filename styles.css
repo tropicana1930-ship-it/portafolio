@@ -119,3 +119,10 @@ h1 em,h2 em{color:#9333ea;letter-spacing:-3px}.hero-lead{color:#62617b;font-size
 .quote-feedback{color:#7c3aed}.quote-privacy{color:#8a849f}
 footer{background:#fffaff;color:#85809a;border-top:1px solid #eee8f7}
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:120px;gap:10px}.hero-art{height:280px;grid-row:1}.hero-copy{grid-row:2}h1{font-size:clamp(43px,11vw,62px);letter-spacing:-3px}.section{padding:70px 0}.project-grid{grid-template-columns:1fr}.project-visual{height:220px}.topbar nav{background:#fffaff;color:#4f4968;border-bottom:1px solid #eee8f7}.topbar nav a{color:#4f4968}}
+
+/* Lectura rápida: tarjetas compactas y consistentes */
+.project-info p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden;min-height:4.8em}
+.project-info h3{line-height:1.25}
+.project-card{display:flex;flex-direction:column}
+.project-info{flex:1}
+@media(max-width:800px){.project-info p{-webkit-line-clamp:3;min-height:0}.project-card{padding:9px}}
