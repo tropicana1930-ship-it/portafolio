@@ -20,7 +20,7 @@ Cada proyecto tiene su propia carpeta en `media/projects/<proyecto>/` con subcar
 - Diseño adaptable a móvil y escritorio.
 
 ## Proyectos destacados
-CinedigPlay / TelePlay (integraciones Drive → Telegram → TelePlay → CinedigPlay), Calidad Berries Pro, Berriey, Nieto Green Care, Klunder AI Business / Agentes Tropi, Tropimahuix / Tropicaña, ComicKlu, PDF Express, Andromeda, NovaVid, MOONI, Sistema de Alertas, Orbit Fleet, Utilidades MX, TiendaHub, Klunder Digital Studio y Android Security Analyzer.
+CinedigPlay / TelePlay (integraciones Drive → Telegram → TelePlay → CinedigPlay), Calidad Berries Pro, Berriey, Nieto Green Care, Klunder AI Business / Agentes Tropi, Tropimahuix / Tropicaña, ComicKlu, PDF Express, Andromeda, NovaVid, MOONI, Sistema de Alertas, Orbit Fleet, Utilidades MX, CVRápido MX, Racha (preview privado), TiendaHub, Klunder Digital Studio y Android Security Analyzer, CVRápido MX, Racha (preview privado) y CinedigPlay & AutoSync (integración privada).
 
 La galería distingue productos desplegados, prototipos y proyectos en desarrollo; no presenta como producción las demostraciones que aún no tienen backend, persistencia o integraciones activas.
 
