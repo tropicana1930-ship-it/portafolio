@@ -19,7 +19,7 @@ async function loadManagedProjects(){
 }
 const form=document.querySelector('#quoteForm');
 if(form){form.addEventListener('submit',async e=>{e.preventDefault();const status=form.querySelector('[role=status]');const submit=form.querySelector('button[type=submit]');if(!db){status.textContent='El formulario está pendiente de configurar. Puedes escribirme por correo mientras tanto.';return}
- const values=Object.fromEntries(new FormData(form).entries());submit.disabled=true;status.textContent='Enviando tu solicitud...';
+ const formData=new FormData(form);if(formData.get('company_site')){status.textContent='No se pudo validar la solicitud.';return}formData.delete('company_site');const values=Object.fromEntries(formData.entries());submit.disabled=true;status.textContent='Enviando tu solicitud...';
  const {error}=await db.from('portfolio_quotes').insert(values);
  submit.disabled=false;if(error){status.textContent='No pudimos registrar tu solicitud. Intenta nuevamente o escríbeme por correo.';return}
  form.reset();status.textContent='¡Solicitud recibida! Revisaré los detalles y me pondré en contacto contigo para preparar tu propuesta.';
