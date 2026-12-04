@@ -139,7 +139,8 @@ values
 ('klunder-digital-studio','Klunder Digital Studio','Sitio · Cotización · Panel','Sitio profesional con catálogo de proyectos, formulario de cotización y panel privado.','https://klunder-digital-studio-zrfd.vercel.app',16),
 ('android-security-analyzer','Android Security Analyzer','Android · Ciberseguridad','Aplicación y backend para análisis de configuraciones de seguridad y reportes.','https://github.com/tropicana1930-ship-it/AndroidSecurityAnalyzer1',17),
 ('cvrapido-mx','CVRápido MX','Web app · Herramienta gratuita','Aplicación web para crear currículums profesionales con editor, vista previa en vivo y descarga en PDF, sin registro.','https://cvrapido-mx.vercel.app',18),
-('racha-app','Racha','PWA · App de hábitos · Preview privado','Aplicación de retos diarios de 60 segundos con seguimiento de rachas, niveles y calendario de actividad. La versión desplegada está en preview privado.','',19)
+('racha-app','Racha','PWA · App de hábitos · Preview privado','Aplicación de retos diarios de 60 segundos con seguimiento de rachas, niveles y calendario de actividad. La versión desplegada está en preview privado.','',19),
+('cinedigplay-autosync','CinedigPlay & AutoSync','Plataforma digital · Integración privada','Plataforma de catálogo audiovisual y flujo Drive → Telegram → TelePlay, con coincidencia TMDB, cola, control de duplicados, cuota semanal y panel de supervisión. Demo privada bajo solicitud.','',20)
 on conflict (slug) do update set
   title = excluded.title,
   category = excluded.category,
