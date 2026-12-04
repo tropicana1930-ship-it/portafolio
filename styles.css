@@ -130,3 +130,7 @@ footer{background:#fffaff;color:#85809a;border-top:1px solid #eee8f7}
 /* Capturas automáticas de sitios públicos: conservan los controles de enlace */
 .project-visual.has-site-shot .portfolio-art{opacity:1;object-fit:cover;background:#fff}
 .project-visual.has-site-shot>*:not(.portfolio-art):not(.visual-no):not(.visual-link){display:none}
+
+/* Fichas sin demo pública: no muestran indicador de enlace ni cursor interactivo */
+.project-visual.is-pending{cursor:default;pointer-events:none}
+.project-visual.is-pending .visual-link{display:none}
